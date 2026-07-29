@@ -39,6 +39,7 @@
             fzf
             gh
             git
+            herdr
             jq
             # kanata
             laravel
