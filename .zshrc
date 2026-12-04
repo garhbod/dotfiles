@@ -11,6 +11,30 @@ zstyle ':completion:*' menu select
 # Case-insensitive and substring path matching
 zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
 
+# --- Plugins (from the nix profile; see flake.nix) ------------------------
+# fzf-tab: fuzzy completion popups (after compinit, before widget wrappers)
+if [ -e $HOME/.nix-profile/share/fzf-tab/fzf-tab.plugin.zsh ]; then
+    source $HOME/.nix-profile/share/fzf-tab/fzf-tab.plugin.zsh
+fi
+
+# Fish-style gray ghost-text history suggestions
+if [ -e $HOME/.nix-profile/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]; then
+    source $HOME/.nix-profile/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+fi
+
+# Real-time command and path coloring
+if [ -e $HOME/.nix-profile/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]; then
+    source $HOME/.nix-profile/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+fi
+
+# Up-arrow filtering based on what you've already typed
+# (must load after zsh-syntax-highlighting)
+if [ -e $HOME/.nix-profile/share/zsh-history-substring-search/zsh-history-substring-search.zsh ]; then
+    source $HOME/.nix-profile/share/zsh-history-substring-search/zsh-history-substring-search.zsh
+    bindkey "$terminfo[kcuu1]" history-substring-search-up
+    bindkey "$terminfo[kcud1]" history-substring-search-down
+fi
+
 # --- Navigation ---------------------------------------------------------
 # Implicit cd (type a directory path without 'cd') and directory stack history
 setopt AUTO_CD

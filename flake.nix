@@ -54,7 +54,10 @@
             # tailscale
             which
             zoxide
-            zsh
+            pkgs.zsh-autosuggestions
+            pkgs.zsh-fzf-tab
+            pkgs.zsh-history-substring-search
+            pkgs.zsh-syntax-highlighting
           ];
 
           ai = with pkgs; [
