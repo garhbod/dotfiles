@@ -3,6 +3,12 @@
 
 # --- Completion system --------------------------------------------------
 # Gives you /u/b/z -> /usr/bin/zsh
+
+# Extra completion definitions (zsh-completions from the nix profile)
+if [ -d $HOME/.nix-profile/share/zsh-completions ]; then
+    fpath=($HOME/.nix-profile/share/zsh-completions $fpath)
+fi
+
 autoload -Uz compinit && compinit
 
 # Arrow-key navigable completion menu
@@ -33,6 +39,14 @@ if [ -e $HOME/.nix-profile/share/zsh-history-substring-search/zsh-history-substr
     source $HOME/.nix-profile/share/zsh-history-substring-search/zsh-history-substring-search.zsh
     bindkey "$terminfo[kcuu1]" history-substring-search-up
     bindkey "$terminfo[kcud1]" history-substring-search-down
+fi
+
+# --- fzf key bindings (Ctrl-R history, Ctrl-T files, Alt-C dirs) ---------
+if [ -e $HOME/.nix-profile/share/fzf/key-bindings.zsh ]; then
+    source $HOME/.nix-profile/share/fzf/key-bindings.zsh
+fi
+if [ -e $HOME/.nix-profile/share/fzf/completion.zsh ]; then
+    source $HOME/.nix-profile/share/fzf/completion.zsh
 fi
 
 # --- Navigation ---------------------------------------------------------
