@@ -8,6 +8,9 @@ if test -e $HOME/.nix-profile/etc/profile.d/nix.fish
     source $HOME/.nix-profile/etc/profile.d/nix.fish
 end
 
+# ripgrep defaults (see ~/.config/ripgrep/config)
+set -gx RIPGREP_CONFIG_PATH "$HOME/.config/ripgrep/config"
+
 # --- Interactive-only stuff ---
 if status is-interactive
     # Commands to run in interactive sessions can go here

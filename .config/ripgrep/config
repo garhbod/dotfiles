@@ -1,0 +1,3 @@
+# ripgrep defaults, prepended to every rg invocation (CLI flags win).
+# Enabled via RIPGREP_CONFIG_PATH in ~/.zprofile and fish's config.fish.
+--smart-case
