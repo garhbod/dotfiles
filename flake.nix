@@ -40,6 +40,7 @@
             gh
             git
             herdr
+            herdr-core
             jq
             # kanata
             laravel
@@ -51,7 +52,6 @@
             starship
             stow
             # tailscale
-            tmux
             which
             zoxide
             zsh
