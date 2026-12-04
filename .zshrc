@@ -4,11 +4,6 @@
 # --- Completion system --------------------------------------------------
 # Gives you /u/b/z -> /usr/bin/zsh
 
-# Extra completion definitions (zsh-completions from the nix profile)
-if [ -d $HOME/.nix-profile/share/zsh-completions ]; then
-    fpath=($HOME/.nix-profile/share/zsh-completions $fpath)
-fi
-
 autoload -Uz compinit && compinit
 
 # Arrow-key navigable completion menu
