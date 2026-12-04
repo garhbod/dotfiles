@@ -44,6 +44,12 @@ if [ -e $HOME/.nix-profile/share/fzf/completion.zsh ]; then
     source $HOME/.nix-profile/share/fzf/completion.zsh
 fi
 
+# --- Atuin: searchable shell history (Ctrl-R) -----------------------------
+# Up-arrow stays with history-substring-search; Atuin owns Ctrl-R.
+if command -v atuin >/dev/null; then
+    eval "$(atuin init zsh --disable-up-arrow)"
+fi
+
 # --- Navigation ---------------------------------------------------------
 # Implicit cd (type a directory path without 'cd') and directory stack history
 setopt AUTO_CD

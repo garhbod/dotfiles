@@ -33,6 +33,7 @@
           pkgs = nixpkgsFor system;
 
           cli = with pkgs; [
+            atuin
             bat
             caddy
             fish
