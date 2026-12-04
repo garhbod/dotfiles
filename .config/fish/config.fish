@@ -16,3 +16,7 @@ if status is-interactive
     # Initialise Starship
     starship init fish | source
 end
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/home/ai/.local/bin" $PATH
