@@ -43,7 +43,8 @@
             pkgs.herdr-core
             jq
             # kanata
-            laravel
+            # TODO: add laravel-cli (the new single-binary Laravel CLI) once
+            # packaged in nixpkgs; installed manually to ~/.laravel/bin for now
             # lazygit
             micro
             nano
