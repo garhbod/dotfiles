@@ -15,7 +15,4 @@ if status is-interactive
     
     # Initialise Starship
     starship init fish | source
-
-    # Initialise Flox default env
-    flox activate --dir ~ -m run | source
 end
