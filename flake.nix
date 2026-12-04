@@ -54,6 +54,7 @@
             tmux
             which
             zoxide
+            zsh
           ];
 
           ai = with pkgs; [
