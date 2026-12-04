@@ -40,7 +40,7 @@
             gh
             git
             herdr
-            herdr-core
+            pkgs.herdr-core
             jq
             # kanata
             laravel
