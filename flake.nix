@@ -36,7 +36,6 @@
             atuin
             bat
             caddy
-            fish
             fzf
             gh
             git
