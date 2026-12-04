@@ -70,3 +70,5 @@ fi
 # --- Prompt -------------------------------------------------------------
 # Initialise Starship
 eval "$(starship init zsh)"
+
+. "$HOME/.config/laravel-cli/env.sh"
