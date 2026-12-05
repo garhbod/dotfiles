@@ -66,8 +66,6 @@
           ai = with pkgs; [
             claude-code
             codex
-            cursor-cli
-            gemini-cli
             opencode
           ];
         in {
