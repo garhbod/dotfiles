@@ -47,6 +47,7 @@
             # packaged in nixpkgs; installed manually to ~/.laravel/bin for now
             # lazygit
             micro
+            mise
             nano
             neovim
             ripgrep
