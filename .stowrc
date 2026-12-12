@@ -2,6 +2,7 @@
 --target=~/
 --ignore='\.codex'
 --ignore='\.claude'
+--ignore='\.worktrees'
 --ignore='\.stowrc'
 --ignore='caddy'
 --ignore='flake.*'
