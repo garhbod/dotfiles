@@ -40,7 +40,7 @@
             gh
             git
             herdr
-            pkgs.herdr-core
+            herdr-core
             jq
             # kanata
             # TODO: add laravel-cli (the new single-binary Laravel CLI) once
@@ -57,11 +57,11 @@
             which
             zoxide
             zsh
-            pkgs.zsh-autosuggestions
-            pkgs.zsh-completions
-            pkgs.zsh-fzf-tab
-            pkgs.zsh-history-substring-search
-            pkgs.zsh-syntax-highlighting
+            zsh-autosuggestions
+            zsh-completions
+            zsh-fzf-tab
+            zsh-history-substring-search
+            zsh-syntax-highlighting
           ];
 
           ai = with pkgs; [
