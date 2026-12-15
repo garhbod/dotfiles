@@ -4,5 +4,6 @@
 --ignore='\.claude'
 --ignore='\.worktrees'
 --ignore='\.stowrc'
+--ignore='TODO\.md'
 --ignore='caddy'
 --ignore='flake.*'
